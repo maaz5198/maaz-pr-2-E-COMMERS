@@ -1,0 +1,320 @@
+:root {
+  --shop-bg: #f5f7fb;
+  --shop-surface: #ffffff;
+  --shop-surface-strong: #f8fafc;
+  --shop-ink: #182230;
+  --shop-muted: #667085;
+  --shop-primary: #175cd3;
+  --shop-primary-dark: #102a56;
+  --shop-accent: #0e9384;
+  --shop-accent-warm: #f79009;
+  --shop-soft: #e8f1ff;
+  --shop-border: #d9e2ec;
+  --shop-ring: rgba(23, 92, 211, 0.18);
+  --shop-shadow: 0 18px 44px rgba(16, 42, 86, 0.1);
+}
+
+body {
+  background:
+    linear-gradient(135deg, rgba(23, 92, 211, 0.08) 0%, rgba(14, 147, 132, 0.04) 34%, transparent 35%),
+    linear-gradient(180deg, #ffffff 0%, var(--shop-bg) 48%, #eef4f8 100%);
+  color: var(--shop-ink);
+  min-height: 100vh;
+}
+
+.app-navbar {
+  backdrop-filter: blur(18px);
+  background: rgba(255, 255, 255, 0.92) !important;
+  border-bottom: 1px solid rgba(217, 226, 236, 0.88);
+  box-shadow: 0 12px 28px rgba(16, 42, 86, 0.07);
+}
+
+.app-navbar-inner {
+  min-height: 4.25rem;
+}
+
+.navbar-brand {
+  align-items: center;
+  color: var(--shop-primary-dark) !important;
+  display: inline-flex;
+  gap: 0.75rem;
+  letter-spacing: 0;
+  min-width: max-content;
+}
+
+.brand-mark {
+  align-items: center;
+  background: linear-gradient(135deg, var(--shop-primary-dark), var(--shop-accent));
+  border-radius: 0.9rem;
+  color: #ffffff;
+  display: inline-flex;
+  font-size: 1rem;
+  font-weight: 800;
+  height: 2.5rem;
+  justify-content: center;
+  width: 2.5rem;
+}
+
+.brand-copy {
+  display: grid;
+  line-height: 1.05;
+}
+
+.brand-title {
+  font-size: 1.15rem;
+  font-weight: 800;
+}
+
+.brand-subtitle {
+  color: var(--shop-muted);
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.app-nav-collapse {
+  gap: 1rem;
+}
+
+.app-nav-list,
+.app-actions {
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.nav-link {
+  border-radius: 999px;
+  color: #344054;
+  font-weight: 650;
+  line-height: 1.2;
+  padding: 0.58rem 0.9rem !important;
+  transition: background-color 0.18s ease, color 0.18s ease;
+}
+
+.nav-link:hover,
+.nav-link:focus,
+.nav-link.active {
+  background: var(--shop-soft);
+  color: var(--shop-primary);
+}
+
+.user-chip {
+  background: #f2f4f7;
+  color: var(--shop-primary-dark);
+  max-width: 12rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.nav-cta {
+  margin-left: 0.4rem;
+  padding-inline: 1rem;
+}
+
+.navbar-toggler {
+  border: 1px solid var(--shop-border);
+  border-radius: 0.85rem;
+  padding: 0.45rem 0.65rem;
+}
+
+.navbar-toggler:focus {
+  box-shadow: 0 0 0 0.22rem var(--shop-ring);
+}
+
+.btn {
+  border-radius: 999px;
+  font-weight: 600;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--shop-primary), var(--shop-primary-dark));
+  border: 0;
+  box-shadow: 0 12px 24px rgba(23, 92, 211, 0.23);
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background: linear-gradient(135deg, #0b4bb3, #0b254f);
+  transform: translateY(-1px);
+}
+
+.btn-outline-primary {
+  border-color: rgba(23, 92, 211, 0.35);
+  color: var(--shop-primary);
+}
+
+.btn-outline-primary:hover {
+  background: var(--shop-primary);
+  border-color: var(--shop-primary);
+}
+
+.page-shell {
+  animation: pageFade 0.35s ease both;
+}
+
+.hero-panel,
+.auth-card,
+.dashboard-card,
+.product-card,
+.table-panel {
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid rgba(217, 226, 236, 0.95);
+  border-radius: 0.9rem;
+  box-shadow: var(--shop-shadow);
+}
+
+.hero-panel {
+  background:
+    linear-gradient(135deg, rgba(16, 42, 86, 0.96), rgba(23, 92, 211, 0.86)),
+    var(--shop-primary-dark);
+  color: #ffffff;
+  overflow: hidden;
+  position: relative;
+}
+
+.hero-panel .text-muted {
+  color: rgba(255, 255, 255, 0.76) !important;
+}
+
+.hero-panel .badge-soft {
+  background: rgba(255, 255, 255, 0.16);
+  color: #ffffff;
+}
+
+.hero-panel .form-control,
+.hero-panel .form-select {
+  border-color: rgba(255, 255, 255, 0.18);
+  box-shadow: 0 10px 25px rgba(16, 42, 86, 0.16);
+}
+
+.product-card {
+  transition: transform 0.24s ease, box-shadow 0.24s ease;
+}
+
+.product-card:hover {
+  box-shadow: 0 24px 55px rgba(15, 23, 42, 0.12);
+  transform: translateY(-6px);
+}
+
+.product-img {
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.form-control,
+.form-select {
+  border-color: var(--shop-border);
+  border-radius: 0.75rem;
+  padding: 0.75rem 1rem;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: rgba(23, 92, 211, 0.55);
+  box-shadow: 0 0 0 0.25rem var(--shop-ring);
+}
+
+.badge-soft {
+  background: var(--shop-soft);
+  color: var(--shop-primary);
+}
+
+.stat-icon {
+  align-items: center;
+  background: linear-gradient(135deg, rgba(23, 92, 211, 0.12), rgba(14, 147, 132, 0.18));
+  border-radius: 0.8rem;
+  color: var(--shop-primary-dark);
+  display: inline-flex;
+  font-weight: 800;
+  height: 2.75rem;
+  justify-content: center;
+  width: 2.75rem;
+}
+
+.table {
+  --bs-table-bg: transparent;
+  --bs-table-hover-bg: #f8fbff;
+}
+
+.table thead th {
+  color: #667085;
+  font-size: 0.8rem;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+.table-hover tbody tr {
+  transition: background-color 0.18s ease;
+}
+
+.empty-state {
+  background: rgba(255, 255, 255, 0.74);
+  border: 1px dashed #b8c6d9;
+  border-radius: 0.85rem;
+  color: var(--shop-muted);
+  padding: 2rem;
+  text-align: center;
+}
+
+.card-title,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--shop-ink);
+}
+
+.hero-panel h1,
+.hero-panel h2,
+.hero-panel h3 {
+  color: #ffffff;
+}
+
+.text-primary {
+  color: var(--shop-primary) !important;
+}
+
+.text-bg-primary {
+  background-color: var(--shop-primary) !important;
+}
+
+@media (max-width: 991.98px) {
+  .app-nav-collapse {
+    background: var(--shop-surface);
+    border: 1px solid var(--shop-border);
+    border-radius: 0.9rem;
+    box-shadow: var(--shop-shadow);
+    margin-top: 0.9rem;
+    padding: 0.75rem;
+  }
+
+  .app-nav-list,
+  .app-actions {
+    align-items: stretch;
+  }
+
+  .nav-link {
+    border-radius: 0.75rem;
+  }
+
+  .nav-cta {
+    margin-left: 0;
+    margin-top: 0.35rem;
+    width: 100%;
+  }
+}
+
+@keyframes pageFade {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
