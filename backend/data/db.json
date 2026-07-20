@@ -1,0 +1,467 @@
+{
+  "users": [
+    {
+      "id": "user-admin",
+      "name": "Admin User",
+      "email": "admin@example.com",
+      "password": "$2a$10$8X1U40q5iqE1Q1fyIze6qOubxnvB/nvJg4aGAM/ZXxGm7ou7ufWG.",
+      "mobile": "1234567890",
+      "address": "Admin Street",
+      "role": "admin",
+      "createdAt": "2026-07-13T12:54:00.331Z"
+    },
+    {
+      "id": "user-1783947705551",
+      "name": "Sint exercitationem ",
+      "email": "Consectetur alias i",
+      "password": "$2a$10$6qHDarpO6qhGlB2xQKTvJudNQzUMNPVYAZhjMwwcBtGRRdw6AqM06",
+      "mobile": "Reprehenderit est fu",
+      "address": "Pariatur Rerum aut ",
+      "role": "user",
+      "createdAt": "2026-07-13T13:01:45.866Z"
+    },
+    {
+      "id": "user-1783948108320",
+      "name": "maaz",
+      "email": "maazjaipuri2@gmail.com",
+      "password": "$2a$10$0pm934THRUcD74DWQgatIOdoZRJ1uoDa13ibrPMss.HblyTYUxcLS",
+      "mobile": "8799601402",
+      "address": "ring road",
+      "role": "user",
+      "createdAt": "2026-07-13T13:08:28.630Z"
+    },
+    {
+      "id": "user-1783949619185",
+      "name": "mmma",
+      "email": "mmma@gmail.com",
+      "password": "$2a$10$Zp9B6eVWMR3UrxUh9leskurvgDPQnCvp//YJCKD/AN21gwKpWhWyG",
+      "mobile": "8799601402",
+      "address": "vdfjkvjkerafn",
+      "role": "user",
+      "createdAt": "2026-07-13T13:33:39.575Z"
+    }
+  ],
+  "categories": [
+    {
+      "id": "cat-1",
+      "categoryName": "Electronics",
+      "description": "Smart devices and accessories",
+      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "cat-2",
+      "categoryName": "Fashion",
+      "description": "Stylish clothing and accessories",
+      "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=600&q=80"
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-1",
+      "categoryId": "cat-1",
+      "productName": "Wireless Headphones",
+      "description": "Immersive sound and comfort",
+      "price": 89.99,
+      "quantity": 15,
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "prod-2",
+      "categoryId": "cat-2",
+      "productName": "Running Shoes",
+      "description": "Lightweight and durable",
+      "price": 74.5,
+      "quantity": 10,
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "prod-3",
+      "categoryId": "cat-1",
+      "productName": "Smart Watch",
+      "description": "Track your day with elegant precision",
+      "price": 129.99,
+      "quantity": 8,
+      "image": "https://images.unsplash.com/photo-1546868871-7041f2a55e12?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "prod-4",
+      "categoryId": "cat-2",
+      "productName": "Leather Backpack",
+      "description": "Premium comfort for daily essentials",
+      "price": 59.99,
+      "quantity": 12,
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "prod-5",
+      "categoryId": "cat-1",
+      "productName": "Laptop Stand",
+      "description": "Ergonomic support for focused work",
+      "price": 39.5,
+      "quantity": 18,
+      "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "prod-6",
+      "categoryId": "cat-2",
+      "productName": "Trendy Jacket",
+      "description": "Stay stylish with a cozy everyday layer",
+      "price": 84,
+      "quantity": 7,
+      "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "prod-7",
+      "categoryId": "cat-1",
+      "productName": "Portable Speaker",
+      "description": "Rich sound for work and travel",
+      "price": 49.99,
+      "quantity": 14,
+      "image": "https://images.unsplash.com/photo-1518444065439-e933c06ce9cd?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "prod-8",
+      "categoryId": "cat-2",
+      "productName": "Sunglasses",
+      "description": "A polished finish for bright days",
+      "price": 32,
+      "quantity": 9,
+      "image": "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "prod-9",
+      "categoryId": "cat-1",
+      "productName": "Wireless Mouse",
+      "description": "Smooth control with a slim design",
+      "price": 24.5,
+      "quantity": 20,
+      "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "prod-10",
+      "categoryId": "cat-2",
+      "productName": "Cotton Scarf",
+      "description": "Soft texture for every season",
+      "price": 18.75,
+      "quantity": 16,
+      "image": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=600&q=80"
+    }
+  ],
+  "cartItems": [],
+  "orders": [
+    {
+      "id": "order-1783948122394",
+      "userId": "user-1783948108320",
+      "products": [
+        {
+          "id": "cart-1783948115769",
+          "userId": "user-1783948108320",
+          "productId": "prod-2",
+          "quantity": 1,
+          "unitPrice": 74.5,
+          "totalPrice": 74.5
+        }
+      ],
+      "totalAmount": 74.5,
+      "paymentStatus": "Paid",
+      "orderStatus": "Processing",
+      "createdAt": "2026-07-13T13:08:42.394Z"
+    },
+    {
+      "id": "order-1784118797439",
+      "userId": "user-1783948108320",
+      "products": [
+        {
+          "id": "cart-1784118790951",
+          "userId": "user-1783948108320",
+          "productId": "prod-1",
+          "quantity": 11,
+          "unitPrice": 89.99,
+          "totalPrice": 989.89
+        }
+      ],
+      "totalAmount": 989.89,
+      "paymentStatus": "Paid",
+      "orderStatus": "Processing",
+      "createdAt": "2026-07-15T12:33:17.439Z"
+    },
+    {
+      "id": "order-1784118798872",
+      "userId": "user-1783948108320",
+      "products": [
+        {
+          "id": "cart-1784118790951",
+          "userId": "user-1783948108320",
+          "productId": "prod-1",
+          "quantity": 11,
+          "unitPrice": 89.99,
+          "totalPrice": 989.89
+        }
+      ],
+      "totalAmount": 989.89,
+      "paymentStatus": "Paid",
+      "orderStatus": "Processing",
+      "createdAt": "2026-07-15T12:33:18.872Z"
+    },
+    {
+      "id": "order-1784118803581",
+      "userId": "user-1783948108320",
+      "products": [
+        {
+          "id": "cart-1784118790951",
+          "userId": "user-1783948108320",
+          "productId": "prod-1",
+          "quantity": 19,
+          "unitPrice": 89.99,
+          "totalPrice": 1709.81
+        }
+      ],
+      "totalAmount": 1709.81,
+      "paymentStatus": "Paid",
+      "orderStatus": "Processing",
+      "createdAt": "2026-07-15T12:33:23.581Z"
+    },
+    {
+      "id": "order-1784118812100",
+      "userId": "user-1783948108320",
+      "products": [
+        {
+          "id": "cart-1784118790951",
+          "userId": "user-1783948108320",
+          "productId": "prod-1",
+          "quantity": 14,
+          "unitPrice": 89.99,
+          "totalPrice": 1259.86
+        }
+      ],
+      "totalAmount": 1259.86,
+      "paymentStatus": "Paid",
+      "orderStatus": "Processing",
+      "createdAt": "2026-07-15T12:33:32.100Z"
+    },
+    {
+      "id": "order-1784118812690",
+      "userId": "user-1783948108320",
+      "products": [
+        {
+          "id": "cart-1784118790951",
+          "userId": "user-1783948108320",
+          "productId": "prod-1",
+          "quantity": 14,
+          "unitPrice": 89.99,
+          "totalPrice": 1259.86
+        }
+      ],
+      "totalAmount": 1259.86,
+      "paymentStatus": "Paid",
+      "orderStatus": "Processing",
+      "createdAt": "2026-07-15T12:33:32.690Z"
+    },
+    {
+      "id": "order-1784118812786",
+      "userId": "user-1783948108320",
+      "products": [
+        {
+          "id": "cart-1784118790951",
+          "userId": "user-1783948108320",
+          "productId": "prod-1",
+          "quantity": 14,
+          "unitPrice": 89.99,
+          "totalPrice": 1259.86
+        }
+      ],
+      "totalAmount": 1259.86,
+      "paymentStatus": "Paid",
+      "orderStatus": "Processing",
+      "createdAt": "2026-07-15T12:33:32.786Z"
+    },
+    {
+      "id": "order-1784118813112",
+      "userId": "user-1783948108320",
+      "products": [
+        {
+          "id": "cart-1784118790951",
+          "userId": "user-1783948108320",
+          "productId": "prod-1",
+          "quantity": 14,
+          "unitPrice": 89.99,
+          "totalPrice": 1259.86
+        }
+      ],
+      "totalAmount": 1259.86,
+      "paymentStatus": "Paid",
+      "orderStatus": "Processing",
+      "createdAt": "2026-07-15T12:33:33.112Z"
+    },
+    {
+      "id": "order-1784118813129",
+      "userId": "user-1783948108320",
+      "products": [
+        {
+          "id": "cart-1784118790951",
+          "userId": "user-1783948108320",
+          "productId": "prod-1",
+          "quantity": 14,
+          "unitPrice": 89.99,
+          "totalPrice": 1259.86
+        }
+      ],
+      "totalAmount": 1259.86,
+      "paymentStatus": "Paid",
+      "orderStatus": "Processing",
+      "createdAt": "2026-07-15T12:33:33.129Z"
+    },
+    {
+      "id": "order-1784118813449",
+      "userId": "user-1783948108320",
+      "products": [
+        {
+          "id": "cart-1784118790951",
+          "userId": "user-1783948108320",
+          "productId": "prod-1",
+          "quantity": 14,
+          "unitPrice": 89.99,
+          "totalPrice": 1259.86
+        }
+      ],
+      "totalAmount": 1259.86,
+      "paymentStatus": "Paid",
+      "orderStatus": "Processing",
+      "createdAt": "2026-07-15T12:33:33.449Z"
+    },
+    {
+      "id": "order-1784118813462",
+      "userId": "user-1783948108320",
+      "products": [
+        {
+          "id": "cart-1784118790951",
+          "userId": "user-1783948108320",
+          "productId": "prod-1",
+          "quantity": 14,
+          "unitPrice": 89.99,
+          "totalPrice": 1259.86
+        }
+      ],
+      "totalAmount": 1259.86,
+      "paymentStatus": "Paid",
+      "orderStatus": "Processing",
+      "createdAt": "2026-07-15T12:33:33.462Z"
+    },
+    {
+      "id": "order-1784118813792",
+      "userId": "user-1783948108320",
+      "products": [
+        {
+          "id": "cart-1784118790951",
+          "userId": "user-1783948108320",
+          "productId": "prod-1",
+          "quantity": 14,
+          "unitPrice": 89.99,
+          "totalPrice": 1259.86
+        }
+      ],
+      "totalAmount": 1259.86,
+      "paymentStatus": "Paid",
+      "orderStatus": "Processing",
+      "createdAt": "2026-07-15T12:33:33.792Z"
+    },
+    {
+      "id": "order-1784118831374",
+      "userId": "user-1783948108320",
+      "products": [
+        {
+          "id": "cart-1784118790951",
+          "userId": "user-1783948108320",
+          "productId": "prod-1",
+          "quantity": 14,
+          "unitPrice": 89.99,
+          "totalPrice": 1259.86
+        },
+        {
+          "id": "cart-1784118826062",
+          "userId": "user-1783948108320",
+          "productId": "prod-2",
+          "quantity": 6,
+          "unitPrice": 74.5,
+          "totalPrice": 447
+        }
+      ],
+      "totalAmount": 1706.86,
+      "paymentStatus": "Paid",
+      "orderStatus": "Processing",
+      "createdAt": "2026-07-15T12:33:51.374Z"
+    },
+    {
+      "id": "order-1784549633869",
+      "userId": "user-1783948108320",
+      "products": [
+        {
+          "id": "cart-1784549626569",
+          "userId": "user-1783948108320",
+          "productId": "prod-7",
+          "quantity": 2,
+          "unitPrice": 49.99,
+          "totalPrice": 99.98
+        }
+      ],
+      "totalAmount": 99.98,
+      "paymentStatus": "Paid",
+      "orderStatus": "Processing",
+      "createdAt": "2026-07-20T12:13:53.869Z"
+    },
+    {
+      "id": "order-1784549634499",
+      "userId": "user-1783948108320",
+      "products": [
+        {
+          "id": "cart-1784549626569",
+          "userId": "user-1783948108320",
+          "productId": "prod-7",
+          "quantity": 2,
+          "unitPrice": 49.99,
+          "totalPrice": 99.98
+        }
+      ],
+      "totalAmount": 99.98,
+      "paymentStatus": "Paid",
+      "orderStatus": "Processing",
+      "createdAt": "2026-07-20T12:13:54.500Z"
+    },
+    {
+      "id": "order-1784549634678",
+      "userId": "user-1783948108320",
+      "products": [
+        {
+          "id": "cart-1784549626569",
+          "userId": "user-1783948108320",
+          "productId": "prod-7",
+          "quantity": 2,
+          "unitPrice": 49.99,
+          "totalPrice": 99.98
+        }
+      ],
+      "totalAmount": 99.98,
+      "paymentStatus": "Paid",
+      "orderStatus": "Processing",
+      "createdAt": "2026-07-20T12:13:54.678Z"
+    },
+    {
+      "id": "order-1784549634835",
+      "userId": "user-1783948108320",
+      "products": [
+        {
+          "id": "cart-1784549626569",
+          "userId": "user-1783948108320",
+          "productId": "prod-7",
+          "quantity": 2,
+          "unitPrice": 49.99,
+          "totalPrice": 99.98
+        }
+      ],
+      "totalAmount": 99.98,
+      "paymentStatus": "Paid",
+      "orderStatus": "Processing",
+      "createdAt": "2026-07-20T12:13:54.835Z"
+    }
+  ]
+}
